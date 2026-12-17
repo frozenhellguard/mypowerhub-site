@@ -2,5 +2,6 @@
 
 Static pages served by GitHub Pages at https://mypowerhub.se: support and legal pages for each app, one folder per app.
 
-- `ruffnotes/` is generated from the Ruffnotes app repo (`npm run site:publish` there). Don't edit it here.
-- `index.html` and `404.html` are edited by hand.
+- `ruffnotes/` only redirects to https://getsevenday.com/ruffnotes (Ruffnotes' pages moved there on 2026-12-17; they are
+  kept so links in Ruffnotes 1.0 still work).
+- `index.html`, `404.html` and `site.css` are edited by hand.
